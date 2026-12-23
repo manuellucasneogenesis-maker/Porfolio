@@ -36,7 +36,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Manuel Lucas Sánchez — Senior Android Engineer Portfolio",
     description:
-      "4.5+ years building production Android & Kotlin Multiplatform apps for international banking (BBVA, Santander, RCI, CaixaNow), retail (Inditex), smart POS terminals (Paytef, CEPSA), and scientific SaaS (NeoGenesis).",
+      "5+ years building production Android & Kotlin Multiplatform apps for international banking (BBVA, Santander, RCI, CaixaNow), retail (Inditex), smart POS terminals (Paytef, CEPSA), and scientific SaaS (NeoGenesis).",
     type: "website",
     locale: "en_US",
   },

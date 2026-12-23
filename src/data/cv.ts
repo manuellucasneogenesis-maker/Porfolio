@@ -188,7 +188,7 @@ export const PORTFOLIO_DATA: Record<Locale, PortfolioContent> = {
       cvSubtitle: "Android Developer · Biotechnologist",
       availabilityBadge: "Active @ Sngular · Founder @ NeoGenesis Development",
       heroSummary:
-        "Android Engineer with 4.5+ years delivering mission-critical mobile applications, multi-module Jetpack Compose libraries, and Kotlin Multiplatform architectures for tier-1 banking, retail, fintech POS terminals, and scientific SaaS.",
+        "Android Engineer with 5+ years delivering mission-critical mobile applications, multi-module Jetpack Compose libraries, and Kotlin Multiplatform architectures for tier-1 banking, retail, fintech POS terminals, and scientific SaaS.",
       heroArchitectureNote:
         "Kotlin · Jetpack Compose · KMP · MVVM / MVI · Dagger Hilt & Koin · Ktor · SOLID & Clean Code",
     },
@@ -251,7 +251,7 @@ export const PORTFOLIO_DATA: Record<Locale, PortfolioContent> = {
     },
     stats: [
       {
-        value: "4.5+ yrs",
+        value: "5+ yrs",
         label: "Android Engineering",
         detail: "Production Kotlin & Java apps since 2021",
       },
@@ -708,7 +708,7 @@ export const PORTFOLIO_DATA: Record<Locale, PortfolioContent> = {
       cvSubtitle: "Desarrollador Android · Biotecnólogo",
       availabilityBadge: "Activo en Sngular · Fundador en NeoGenesis Development",
       heroSummary:
-        "Ingeniero Android con más de 4,5 años desarrollando aplicaciones móviles críticas, librerías multimódulo en Jetpack Compose y arquitecturas Kotlin Multiplatform para banca internacional, retail, terminales POS fintech y SaaS científico.",
+        "Ingeniero Android con más de 5 años desarrollando aplicaciones móviles críticas, librerías multimódulo en Jetpack Compose y arquitecturas Kotlin Multiplatform para banca internacional, retail, terminales POS fintech y SaaS científico.",
       heroArchitectureNote:
         "Kotlin · Jetpack Compose · KMP · MVVM / MVI · Dagger Hilt & Koin · Ktor · SOLID & Clean Code",
     },
@@ -771,7 +771,7 @@ export const PORTFOLIO_DATA: Record<Locale, PortfolioContent> = {
     },
     stats: [
       {
-        value: "4,5+ años",
+        value: "5+ años",
         label: "Ingeniería Android",
         detail: "Apps en producción con Kotlin y Java desde 2021",
       },
